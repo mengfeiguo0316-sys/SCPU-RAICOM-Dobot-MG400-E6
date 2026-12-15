@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+venv/
+.venv/
+env/
+
+# Visual Studio / C#
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# IDE & OS
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
