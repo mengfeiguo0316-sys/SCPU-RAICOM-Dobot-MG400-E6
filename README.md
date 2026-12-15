@@ -15,6 +15,8 @@
 [`2025`（MG400 + 滑轨 + 双相机 + C# + YOLOv8）](https://github.com/mengfeiguo0316-sys/SCPU-RAICOM-Dobot-MG400-E6/tree/2025) ·
 [`2026`（当前：Dobot E6 六轴 + 2D + RealSense D435 + PyQt5）](https://github.com/mengfeiguo0316-sys/SCPU-RAICOM-Dobot-MG400-E6/tree/2026)
 
+**团队协作：** [《集训队 Fork 与 PR 提交流程指南（CONTRIBUTING.md）》](CONTRIBUTING.md)
+
 </div>
 
 > **文档说明：** 本 README 遵循工程化系统文档规范编写（文档结构设计参考了开源社区 [`unseek4-cloud/RAICOM2026-VisionRobotics-Dobot`](https://github.com/unseek4-cloud/RAICOM2026-VisionRobotics-Dobot) 的多维度结构化表达），正文所有代码模块、通信协议、标定参数及算法公式均严格对应本分支归档的真实工程文件。
