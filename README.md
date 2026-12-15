@@ -15,6 +15,8 @@
 [`2025`（当前：MG400 + 滑轨 + 双相机 + C# + YOLOv8）](https://github.com/mengfeiguo0316-sys/SCPU-RAICOM-Dobot-MG400-E6/tree/2025) ·
 [`2026`（Dobot E6 六轴 + 2D + RealSense D435 + PyQt5）](https://github.com/mengfeiguo0316-sys/SCPU-RAICOM-Dobot-MG400-E6/tree/2026)
 
+**团队协作：** [《集训队 Fork 与 PR 提交流程指南（CONTRIBUTING.md）》](CONTRIBUTING.md)
+
 </div>
 
 ---
